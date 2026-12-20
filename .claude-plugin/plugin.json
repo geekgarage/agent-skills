@@ -1,0 +1,13 @@
+{
+  "name": "agent-skills",
+  "version": "1.0.0",
+  "description": "Reusable skills for coding agents, starting with code-flow: a seven-phase, gated workflow for any code change.",
+  "author": {
+    "name": "geekgarage",
+    "url": "https://github.com/geekgarage"
+  },
+  "homepage": "https://github.com/geekgarage/agent-skills",
+  "repository": "https://github.com/geekgarage/agent-skills",
+  "license": "MIT",
+  "keywords": ["skills", "workflow", "code-flow"]
+}

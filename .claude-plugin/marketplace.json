@@ -1,0 +1,16 @@
+{
+  "name": "geekgarage",
+  "description": "Reusable skills for coding agents from geekgarage.",
+  "owner": {
+    "name": "geekgarage",
+    "url": "https://github.com/geekgarage"
+  },
+  "plugins": [
+    {
+      "name": "agent-skills",
+      "source": "./",
+      "description": "Reusable skills for coding agents, starting with code-flow: a seven-phase, gated workflow for any code change.",
+      "version": "1.0.0"
+    }
+  ]
+}
