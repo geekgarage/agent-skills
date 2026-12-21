@@ -23,6 +23,10 @@ Track the phases in the session's task list (one item per phase, or per sub-step
 
 Read the project's own instructions first: `AGENTS.md`, `CLAUDE.md`, `README.md`, `CONTRIBUTING.md`, and any handover/state notes the project mentions. They override the generic advice below – language to answer in, branch naming, line endings, syntax-check commands, files that must never be committed, deploy rules. Note them; you will need them in Build, Test, Commit and Push.
 
+## Characters: English or Nordic only
+
+Everything you write – replies, plans, code, comments, commit messages, file contents – uses only English letters (plain ASCII) and the Nordic letters æ ø å ä ö (and capitals Æ Ø Å Ä Ö). Never mix in characters from other scripts (for example Chinese, Japanese, Cyrillic) or stray symbols, even for a single word. If you notice one in your own output, rewrite it. Existing text in the repository that already uses other characters may stay as it is; don't add more.
+
 ## 1. Plan
 
 Restate the task in one or two sentences, then write down:
