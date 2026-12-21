@@ -27,6 +27,15 @@ Read the project's own instructions first: `AGENTS.md`, `CLAUDE.md`, `README.md`
 
 Everything you write – replies, plans, code, comments, commit messages, file contents – uses only English letters (plain ASCII) and the Nordic letters æ ø å ä ö (and capitals Æ Ø Å Ä Ö). Never mix in characters from other scripts (for example Chinese, Japanese, Cyrillic) or stray symbols, even for a single word. If you notice one in your own output, rewrite it. Existing text in the repository that already uses other characters may stay as it is; don't add more.
 
+## Progress log: don't rely on memory
+
+Long sessions get compacted, and details of earlier work are lost. Keep a progress log in the repository root, `.agent-progress.md`, so the work survives that:
+
+- At the start, read it if it exists, and check that the project ignores it (add `.agent-progress.md` to `.git/info/exclude` if it isn't ignored; never commit it).
+- After each phase and each important finding, append a few lines: date, phase, what was done (files, commands, results), decisions and why, and what's next. Keep it short and factual.
+- When you seem to have lost track (after a summary, or when unsure what was already done), read the log before doing anything else, and trust it over your own recollection.
+- When the task is finished, write a final entry with the outcome and remove entries that no longer matter.
+
 ## 1. Plan
 
 Restate the task in one or two sentences, then write down:
